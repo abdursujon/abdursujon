@@ -1,4 +1,4 @@
-# Hi, I am Sujon.
+# Hi, I am Sujon
 
 Currently I am in my last year at university studying a BSc in Computer Science at the University of Salford.
 
